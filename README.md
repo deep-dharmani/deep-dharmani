@@ -19,10 +19,7 @@
 
 ---
 
-## 01 — ABOUT ME
-
  
-
 ## 01 — ABOUT ME
 
 Hey! I'm **Deep Dharmani**, a student and self-taught Python developer passionate about backend development.
