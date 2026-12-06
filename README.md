@@ -81,9 +81,6 @@ I'm continuously learning, building projects, and exploring new technologies to 
 
 ---
 
-## 04 — GITHUB STATISTICS
-
-<div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=deep-dharmani&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 
@@ -96,16 +93,6 @@ I'm continuously learning, building projects, and exploring new technologies to 
 </div>
 
 ---
-
-## 05 — CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=deep-dharmani&bg_color=0d1117&color=ffffff&line=888888&point=ffffff&area=true&hide_border=true" width="100%" />
-
-</div>
-
-
 ## 06 — CURRENT LEARNING GOALS
 
 - Python Fundamentals
