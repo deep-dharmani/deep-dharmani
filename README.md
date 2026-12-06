@@ -1,6 +1,15 @@
 
 <div align="center">
 
+<br/>
+
+<div align="center">
+  <img
+    src="presentation.png"
+    alt="Deep Dharmani presenting FastAPI"
+    width="800"
+  />
+</div>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:292929&height=230&section=header&text=DEEP%20DHARMANI&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=PYTHON%20DEVELOPER%20%7C%20AI%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2500&pause=900&color=FFFFFF&center=true&vCenter=true&width=650&lines=Self-Taught+Python+Developer;Exploring+AI+Engineering;Building+APIs+with+FastAPI;Learning.+Building.+Improving." />
