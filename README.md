@@ -55,8 +55,6 @@ I'm continuously learning, building projects, and exploring new technologies to 
 
 </div>
 
----
-
 <a href="https://github.com/deep-dharmani/Github-profiles-finder">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=deep-dharmani&repo=Github-profiles-finder&theme=github_dark&hide_border=true" />
 </a>
@@ -67,9 +65,7 @@ I'm continuously learning, building projects, and exploring new technologies to 
 
 <a href="https://github.com/deep-dharmani/Fast_Api_notes">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=deep-dharmani&repo=Fast_Api_notes&theme=github_dark&hide_border=true" />
-</a>
 
-</div>
 
 <div align="center">
 
