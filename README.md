@@ -57,14 +57,6 @@ I'm continuously learning, building projects, and exploring new technologies to 
 
 ---
 
-## 03 — FEATURED PROJECTS
-
-<div align="center">
-
-<a href="https://github.com/deep-dharmani/Real-banking-sytem">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=deep-dharmani&repo=Real-banking-sytem&theme=github_dark&hide_border=true" />
-</a>
-
 <a href="https://github.com/deep-dharmani/Github-profiles-finder">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=deep-dharmani&repo=Github-profiles-finder&theme=github_dark&hide_border=true" />
 </a>
