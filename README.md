@@ -150,8 +150,6 @@ I'm continuously learning, building projects, and exploring new technologies to 
 
 <br/><br/>
 
-### "Great developers are built through consistency, curiosity, and continuous learning."
-
 **Thanks for visiting my profile! ⭐**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:292929,100:000000&height=110&section=footer" />
