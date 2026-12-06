@@ -3,7 +3,7 @@
 
 <br/>
 
-<div align="center">
+<div align="center" style="background-color: #000000;">
   <img
     src="FastAPI Presentation on Stage.png"
     alt="Deep Dharmani presenting FastAPI"
