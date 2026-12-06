@@ -53,7 +53,7 @@ I'm continuously learning, building projects, and exploring new technologies to 
 
 ### Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=github,vscode" />
 
 </div>
 
