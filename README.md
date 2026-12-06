@@ -5,7 +5,7 @@
 
 <div align="center">
   <img
-    src="presentation.png"
+    src="FastAPI Presentation on Stage.png"
     alt="Deep Dharmani presenting FastAPI"
     width="800"
   />
