@@ -9,10 +9,7 @@
 
 <a href="https://github.com/deep-dharmani">
 <img src="https://komarev.com/ghpvc/?username=deep-dharmani&style=for-the-badge&color=000000&label=PROFILE+VIEWS" />
-</a>
-
-<a href="https://github.com/deep-dharmani?tab=followers">
-<img src="https://img.shields.io/github/followers/deep-dharmani?style=for-the-badge&color=000000&labelColor=000000&logo=github&label=FOLLOWERS" />
+ 
 </a>
 
 </div>
@@ -33,8 +30,6 @@ I'm continuously learning, building projects, and exploring new technologies to 
 - 🚀 Building practical projects to improve my skills.
 - 🌍 Aspiring Backend Developer with a goal of gaining international internship experience.
 
-**My philosophy:** Learn. Build. Improve. Repeat.
-
 ## 02 — TECH STACK
 
 <div align="center">
@@ -50,6 +45,7 @@ I'm continuously learning, building projects, and exploring new technologies to 
 ### Database
 
 <img src="https://skillicons.dev/icons?i=postgresql" />
+
 
 ### Tools
 
