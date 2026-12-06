@@ -105,15 +105,6 @@ I'm continuously learning, building projects, and exploring new technologies to 
 
 </div>
 
-### Contribution Snake 🐍
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/deep-dharmani/deep-dharmani/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
-
-</div>
-
----
 
 ## 06 — CURRENT LEARNING GOALS
 
