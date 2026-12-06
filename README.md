@@ -11,7 +11,7 @@
   <br/>
 
   <img
-    src="./presentation.png"
+    src="FastAPI Presentation on Stage.png"
     alt="Deep Dharmani presenting"
     width="100%"
   />
