@@ -10,15 +10,6 @@
 
   <br/>
 
-  <img
-    src="FastAPI Presentation on Stage.png"
-    alt="Deep Dharmani presenting"
-    width="100%"
-  />
-
-</div>
-
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2500&pause=900&color=FFFFFF&center=true&vCenter=true&width=650&lines=Self-Taught+Python+Developer;Exploring+AI+Engineering;Building+APIs+with+FastAPI;Learning.+Building.+Improving." />
 
 <br/>
