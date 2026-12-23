@@ -48,7 +48,8 @@ I'm continuously learning, building projects, and exploring new technologies to 
 
 <img src="https://skillicons.dev/icons?i=postgresql" />
 
-<img src="https://skillicons.dev/icons?i=MySQL Workbench" />
+<img src="https://skillicons.dev/icons?i=MySQL" />
+
 ### Tools
 
 <img src="https://skillicons.dev/icons?i=github,vscode,postman" />
