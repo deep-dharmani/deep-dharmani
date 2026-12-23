@@ -48,7 +48,7 @@ I'm continuously learning, building projects, and exploring new technologies to 
 
 <img src="https://skillicons.dev/icons?i=postgresql" />
 
-<img src="https://skillicons.dev/icons?i=MySQL" />
+<img src="https://skillicons.dev/icons?i=si-mysql" />
 
 ### Tools
 
