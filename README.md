@@ -25,9 +25,9 @@ Hey! I'm **Deep Dharmani**, a student and self-taught Python developer passionat
 
 I'm continuously learning, building projects, and exploring new technologies to improve my development skills.
 
-- 🐍 Self-taught Python programmer.
+- 🐍 Python programmer.
 - ⚡ Currently exploring FastAPI and Backend Development.
-- 🗄️ Learning PostgreSQL and SQLAlchemy.
+- 🗄️ Database use in python application of fastapi.
 - 🔐 Exploring REST APIs and Authentication.
 - 🚀 Building practical projects to improve my skills.
 - 🌍 Aspiring Backend Developer with a goal of gaining international internship experience.
